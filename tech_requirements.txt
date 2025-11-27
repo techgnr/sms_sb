@@ -1,0 +1,1 @@
+1. Docker is compulsory in depth for working , docker will be implemented instead of env 
